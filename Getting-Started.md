@@ -1,6 +1,6 @@
 Ivport is using Raspberry Pi VideoCore camera library. Therefore firstly camera module support should be enabled in Raspberry Pi's operation system.
 
-## Enabling The Camera
+### Enabling The Camera
 
 Open the `raspi-config` tool from the Terminal:
 
@@ -8,7 +8,7 @@ Open the `raspi-config` tool from the Terminal:
 
 Select `Enable Camera` and hit Enter, then go to `Finish` and you'll be prompted to reboot.
 
-## Testing Camera Module
+### Testing Camera Module
 
 Once Raspberry Pi rebooted, single camera module can be checked without using Ivport.
 
@@ -18,7 +18,7 @@ Taking a simple photograph from the Terminal:
 
 If everything seems well, Ivport will be usable easily.
 
-## Attaching Ivport Module
+### Attaching Ivport Module
 
 Shutdown Raspberry Pi with `sudo shutdown -h now` and disconnect power supply to attach Ivport module and its connected camera modules together without any damage.
 
