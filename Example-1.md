@@ -1,1 +1,0 @@
-Sample code for switching camera modules.
