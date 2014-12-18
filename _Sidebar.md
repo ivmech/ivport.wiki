@@ -1,5 +1,6 @@
 * [[Home]]
  * [[Getting Started]]
+ * [[Important Fix]]
 * [[Sample Codes]]
  * [[Example 1]]
  * [[Example 2]]
