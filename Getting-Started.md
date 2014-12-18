@@ -24,6 +24,6 @@ Shutdown Raspberry Pi with `sudo shutdown -h now` and disconnect power supply to
 
 Once Ivport is attached, you can power on Raspberry Pi normally.
 
-### Please See [[Important Fix]]
-
 [[Sample Codes]]
+
+### Also please see [[Important Fix]].
