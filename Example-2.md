@@ -17,3 +17,5 @@ It asks which camera wanted to use with `Enter Selection (q for quit):`
 You can open `VLC Player` and choose `Media` and `Open Network Stream`
 
 `rtsp://RASPBERRYPI_IP_ADDRESS:8554/`
+
+[[Example 3]]
