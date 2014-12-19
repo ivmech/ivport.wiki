@@ -34,3 +34,5 @@ def capture(cam):
 Therefore it can be started with `sudo python ivport_capture_A.py` from the Terminal;
 
 It saves `capture_1.jpg, capture_2.jpg, capture_3.jpg, capture_4.jpg` to working directory.
+
+[[Fast Capture]]
