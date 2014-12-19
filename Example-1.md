@@ -18,7 +18,7 @@ gp.output(12, True)
 ```
 ### Starting Ivport Switching
 
-Therefore it can be started with `sudo python ivport-test-A.py` from the Terminal;
+Therefore it can be started with `sudo python ivport_test_A.py` from the Terminal;
 
 It asks which camera wanted to use with `Enter Selection (q for quit):`
 
