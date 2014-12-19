@@ -1,4 +1,4 @@
-Sample python script [ivport-test-A.py](ivport/ivport-test-A.py) is switching camera with using GPIO levels by user input. Before using it, required dependency `python-rpi.gpio` have to be installed with `sudo apt-get install python-rpi.gpio` command from the Terminal.
+Sample python script [ivport_test_A.py](ivport/ivport_test_A.py) is switching camera with using GPIO levels by user input. Before using it, required dependency `python-rpi.gpio` have to be installed with `sudo apt-get install python-rpi.gpio` command from the Terminal.
 
 ```python
 ...
