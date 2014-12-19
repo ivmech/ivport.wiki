@@ -1,4 +1,4 @@
-Sample python script [ivport_capture_A.py](ivport/ivport_capture_A.py) is switching camera with using GPIO levels one by one in loop that captures with using `raspistill`. Before using it, required dependency `python-rpi.gpio` have to be installed with `sudo apt-get install python-rpi.gpio` command from the Terminal.
+Sample python script [ivport_capture_A.py](/ivmech/ivport/blob/master/ivport_capture_A.py) is switching camera with using GPIO levels one by one in loop that captures with using `raspistill`. Before using it, required dependency `python-rpi.gpio` have to be installed with `sudo apt-get install python-rpi.gpio` command from the Terminal.
 
 ```python
 ...
