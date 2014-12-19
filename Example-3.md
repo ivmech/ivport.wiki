@@ -35,4 +35,4 @@ Therefore it can be started with `sudo python ivport_capture_A.py` from the Term
 
 It saves `capture_1.jpg, capture_2.jpg, capture_3.jpg, capture_4.jpg` to working directory.
 
-[[Fast Capture]]
+[[Example 4]]
