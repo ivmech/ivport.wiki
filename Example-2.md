@@ -6,7 +6,7 @@ Also it is possible to switch camera while video streaming with Ivport. Streamin
 
 ### Starting Ivport Switching
 
-Therefore it can be started with sudo python ivport-test-A.py from another terminal;
+Therefore it can be started with `sudo python ivport_test_A.py` from another terminal;
 
 It asks which camera wanted to use with `Enter Selection (q for quit):`
 
