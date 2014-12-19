@@ -18,7 +18,7 @@ Fixing this issue can be applied by below modifications;
 Connection between top layer's **INPUT**, **CAM1** and **CAM3** connectors' pin 11.
 
 **Alternative Fix**;
-Connection between **CSI Connectors of Camera Modules** **Pin 11** and **Pin 15**
+Connection between **CSI Connectors of Camera Modules'** **Pin 11** and **Pin 15**
 
 ![alt ivport fix](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_fix_01.jpg)
 
@@ -28,7 +28,7 @@ Connection between **CSI Connectors of Camera Modules** **Pin 11** and **Pin 15*
 Connection between top layer's **CAM3**, bottom layer's **CAM2** and **CAM4** connectors' pin 11.
 
 **Alternative Fix**;
-Connection between **CSI Connectors of Camera Modules** **Pin 11** and **Pin 15**
+Connection between **CSI Connectors of Camera Modules'** **Pin 11** and **Pin 15**
 
 ![alt ivport fix](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_fix_02.jpg)
 
