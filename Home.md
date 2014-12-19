@@ -6,6 +6,9 @@ Each Ivport makes possible to connect 4 Camera Module to single Raspberry Pi com
 
 ![alt ivport](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_cameras.jpg)
 
+4 Camera Modules was mounted in 3D printed camera case 
+![alt ivport](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_04.jpg)
+
 [[Getting Started]]
 
 ### Also please see [[Important Fix]].
