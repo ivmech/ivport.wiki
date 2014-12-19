@@ -5,6 +5,7 @@ Sample python script [ivport_fast.py](/ivmech/ivport/blob/master/ivport_fast/ivp
 First it is needed to be change permissions of `ivport_fast.sh` and `ivportfastcamd` files with;
 
 `chmod +x ivport_fast.sh`
+
 `chmod +x ivportfastcamd`
 
 ### Starting Ivport Fast Capture
