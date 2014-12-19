@@ -14,13 +14,22 @@ Fixing this issue can be applied by below modifications;
 
 ### Top View
 
+**First Alternative**
 Connection between top layer's **INPUT**, **CAM1** and **CAM3** connectors' pin 11.
+
+**Second Alternative**
+Connection between **CSI Connectors of Camera Modules** **Pin 11** and **Pin 15**
 
 ![alt ivport fix](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_fix_01.jpg)
 
 ### Bottom View
 
+**First Alternative**
 Connection between top layer's **CAM3**, bottom layer's **CAM2** and **CAM4** connectors' pin 11.
+
+**Second Alternative**
+Connection between **CSI Connectors of Camera Modules** **Pin 11** and **Pin 15**
+
 ![alt ivport fix](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_fix_02.jpg)
 
 Note: This issue will be fixed as soon as possible at production revision 2.
