@@ -18,4 +18,6 @@ You can open `VLC Player` and choose `Media` and `Open Network Stream`
 
 `rtsp://RASPBERRYPI_IP_ADDRESS:8554/`
 
+[IVPort Manual Video Switching](http://www.youtube.com/watch?v=bzw80AsX4OM)
+
 [[Example 3]]
