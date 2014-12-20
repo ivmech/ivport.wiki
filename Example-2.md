@@ -18,10 +18,8 @@ You can open `VLC Player` and choose `Media` and `Open Network Stream`
 
 `rtsp://RASPBERRYPI_IP_ADDRESS:8554/`
 
-### Video of manual stream switching
+### Video of manual switching stream with 4 camera modules
 
 [![IVPort Manual Video Switching](http://img.youtube.com/vi/bzw80AsX4OM/0.jpg)](http://www.youtube.com/watch?v=bzw80AsX4OM)
-
-YT("bzw80AsX4OM", print = TRUE)
 
 [[Example 3]]
