@@ -20,4 +20,7 @@ You can open `VLC Player` and choose `Media` and `Open Network Stream`
 
 [IVPort Manual Video Switching](http://www.youtube.com/watch?v=bzw80AsX4OM)
 
+[![IVPort Manual Video Switching](http://img.youtube.com/vi/bzw80AsX4OM/0.jpg)](http://www.youtube.com/watch?v=bzw80AsX4OM)
+
+
 [[Example 3]]
