@@ -14,4 +14,4 @@ Ivport's functional states can be configured with digital signals as shown at be
 
 See [[Example 1]] for basic usage.
 
-### Also please see [[Important Fix]].
+### Also please see [[Important Fix]] for revision 1 boards.
