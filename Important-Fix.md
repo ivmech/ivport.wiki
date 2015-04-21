@@ -1,4 +1,4 @@
-# For Only Revision 1
+# Please Consider It For Only Revision 1 Boards
 
 Ivport Raspberry Pi Camera Module Multiplexer is nascent product that may have some missings and limitations because of design, manufacturing and RPi's closed source video core libraries.
 
