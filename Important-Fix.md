@@ -1,3 +1,5 @@
+# For Only Revision 1
+
 Ivport Raspberry Pi Camera Module Multiplexer is nascent product that may have some missings and limitations because of design, manufacturing and RPi's closed source video core libraries.
 
 There is one important feedback from **Michael M. Hoyer**. He claimed that CSI connector's **pin 11** (CAM_GPIO pin) should be connected for Ivport's working properly. Otherwise capturing may not be possible over Ivport after 2-3 capturing.
