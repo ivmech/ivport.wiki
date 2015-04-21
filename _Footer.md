@@ -1,1 +1,0 @@
-![alt ivmech raspberry pi](https://raw.githubusercontent.com/ivmech/ivport/master/images/rpi_ivmech.png)
