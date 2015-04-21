@@ -1,5 +1,6 @@
 * [[Home]]
  * [[Getting Started]]
+ * [[Capture Sequence]]
  * [[Important Fix]]
 * [[Sample Codes]]
  * [[Example 1]]
