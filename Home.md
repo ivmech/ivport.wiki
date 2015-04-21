@@ -11,5 +11,5 @@ Each Ivport makes possible to connect 4 Camera Module to single Raspberry Pi com
 
 [[Getting Started]]
 
-### Also please see [[Important Fix]].
+### Also please see [[Important Fix]] for revision 1 boards.
 
