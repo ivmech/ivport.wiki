@@ -26,4 +26,4 @@ Once Ivport is attached, you can power on Raspberry Pi normally.
 
 [[Sample Codes]]
 
-### Also please see [[Important Fix]].
+### Also please see [[Important Fix]] for revision 1 boards.
