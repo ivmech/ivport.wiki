@@ -2,7 +2,7 @@ Ivport Raspberry Pi Camera Module Multiplexer is nascent product that may have s
 
 There is one important feedback from **Michael M. Hoyer**. He claimed that CSI connector's **pin 11** (CAM_GPIO pin) should be connected for Ivport's working properly. Otherwise capturing may not be possible over Ivport after 2-3 capturing.
 
-It was unintended design failure at development milestone but Ivport was working well even without pin 11 is connected. Development milestone failure was migrated to production of revision 1. But after production, longer duration (> 5 minutes) video switching tests showed that signal of camera is lost some minutes later.
+It was unintended design failure at development milestone but Ivport was working well even without pin 11 is connected. Development milestone failure was migrated to production of **revision 1**. But after production, longer duration (> 5 minutes) video switching tests showed that signal of camera is lost some minutes later.
 
 Therefore **4 Camera Module CSI connectors' pin 11** is not connected to **Input CSI connector's pin 11**. It may cause random errors such as below;
 
