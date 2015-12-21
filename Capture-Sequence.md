@@ -25,6 +25,9 @@ Therefore it can be started with `sudo python ivport_capture_sequence_A.py` from
 
 It ends with `Captured 90 frames at total 28.78fps`
 
+### [Youtube video](https://www.youtube.com/watch?v=w4JZN7Y0d2o) of stereo recording with 2 camera modules
+[![IVPort Stereo Recording](https://raw.githubusercontent.com/ivmech/ivport/master/images/ivport_stereo_01.jpg)](https://www.youtube.com/watch?v=w4JZN7Y0d2o)
+
 **The closest approach to simultaneous capturing at 7fps with each camera connected to Ivport Camera Multiplexer.**
 
 [![capture sequence ivport simultaneous](https://raw.githubusercontent.com/ivmech/ivport/master/images/capture_sequence_28fps_thumb.jpeg)](https://raw.githubusercontent.com/ivmech/ivport/master/images/capture_sequence_28fps.jpeg)
